@@ -1,0 +1,18 @@
+# Entornos virtuales de Python
+myvenv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Base de datos local (opcional, pero recomendado ignorar en producción)
+db.sqlite3
+
+# Archivos de Node.js (React)
+node_modules/
+dist/
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
